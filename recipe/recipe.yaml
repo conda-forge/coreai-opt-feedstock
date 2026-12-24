@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.5.0"
+  version: "0.6.0"
 
 package:
   name: coreai-opt
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/c/coreai-opt/coreai_opt-${{ version }}.tar.gz
-  sha256: 3d95de231ba4e778cf75508fa9688b53275d8ec24283bbada42ad3fa41e04ef7
+  sha256: 9bdcb89d33dd7e180dd3979dc3a0b74c00d05cb66cb55aabe15af0f294754d0a
   patches:
     # The conda-forge `ninja` package ships no pip metadata, so `pip check`
     # complains about the declared runtime dependency on ninja.
